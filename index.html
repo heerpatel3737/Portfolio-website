@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heer Patel | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Heer Patel, a second-year Computer Science student interested in web development, information security, and networking."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Parallax background layers (GSAP will animate on scroll) -->
+    <div class="parallax-wrap" aria-hidden="true">
+      <div class="parallax-layer parallax-layer-1"></div>
+      <div class="parallax-layer parallax-layer-2"></div>
+      <div class="parallax-layer parallax-layer-3"></div>
+    </div>
+
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo magnetic-el">Heer<span>Patel</span></a>
+        <nav class="nav-links" id="nav-links">
+          <a href="#home" class="magnetic-el">Home</a>
+          <a href="#about" class="magnetic-el">About</a>
+          <a href="#skills" class="magnetic-el">Skills</a>
+          <a href="#projects" class="magnetic-el">Projects</a>
+          <a href="#contact" class="magnetic-el">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / Home Section -->
+      <section id="home" class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="hero-kicker gsap-reveal">Computer Science Student | Web Developer | Networking & Security Enthusiast</p>
+            <h1 class="gsap-reveal">Hi, I'm <span class="accent">Heer Patel</span></h1>
+            <p class="hero-subtitle gsap-reveal">
+              I build modern web experiences and explore information security, networking, and databases.
+            </p>
+            <div class="hero-actions gsap-reveal">
+              <a href="#projects" class="btn primary magnetic-btn">View Projects</a>
+              <a href="#contact" class="btn ghost magnetic-btn">Contact Me</a>
+            </div>
+            <div class="hero-meta gsap-reveal">
+              <span><i class="fa-solid fa-location-dot"></i> Surat, Gujarat, India</span>
+              <span><i class="fa-solid fa-graduation-cap"></i> Charotar University of Science and Technology</span>
+            </div>
+          </div>
+          <div class="hero-image-wrapper gsap-reveal">
+            <!-- Replace profile.jpg with your actual image inside images/ -->
+            <div class="hero-image-border">
+              <img
+                src="images/profile.jpeg"
+                alt="Portrait of Heer Patel"
+                class="hero-image"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+          <span class="scroll-indicator-mouse">
+            <span class="scroll-indicator-wheel"></span>
+          </span>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section" data-parallax-section>
+        <div class="container">
+          <div class="section-header gsap-section-header">
+            <h2>About Me</h2>
+            <p>A quick introduction about who I am and what I enjoy doing.</p>
+          </div>
+          <div class="about-grid">
+            <div class="about-text card">
+              <p>
+                I am a second-year Computer Science student at Charotar University of Science and Technology with a strong
+                interest in technology, programming, and security. I enjoy building web applications and continuously
+                improving my development skills.
+              </p>
+              <p>
+                Along with web development, I am exploring information security and currently learning networking through
+                the Cisco Certified Network Associate (CCNA) program to understand networking fundamentals, protocols, and
+                security concepts.
+              </p>
+              <p>
+                I am also learning databases and working with SQL and MySQL to manage and organize data effectively. I enjoy
+                learning new technologies and building projects that improve my practical knowledge.
+              </p>
+            </div>
+            <div class="about-aside">
+              <div class="about-highlight card">
+                <h3>Current Focus</h3>
+                <ul>
+                  <li>Modern web development</li>
+                  <li>Networking and CCNA fundamentals</li>
+                  <li>Information security basics</li>
+                  <li>Databases with SQL & MySQL</li>
+                </ul>
+              </div>
+              <div class="about-highlight card">
+                <h3>Interests</h3>
+                <ul>
+                  <li>Information Security</li>
+                  <li>Networking</li>
+                  <li>Web Development</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section section-alt" data-parallax-section>
+        <div class="container">
+          <div class="section-header gsap-section-header">
+            <h2>Skills</h2>
+            <p>Technologies and areas I am working with and exploring.</p>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-category card">
+              <h3><i class="fa-solid fa-code"></i> Programming Languages</h3>
+              <ul>
+                <li><i class="fa-solid fa-angle-right"></i> C</li>
+                <li><i class="fa-solid fa-angle-right"></i> C++</li>
+                <li><i class="fa-solid fa-angle-right"></i> Java</li>
+                <li><i class="fa-solid fa-angle-right"></i> JavaScript</li>
+              </ul>
+            </div>
+            <div class="skill-category card">
+              <h3><i class="fa-solid fa-laptop-code"></i> Web Development</h3>
+              <ul>
+                <li><i class="fa-brands fa-html5"></i> HTML</li>
+                <li><i class="fa-brands fa-css3-alt"></i> CSS</li>
+                <li><i class="fa-brands fa-js"></i> JavaScript</li>
+              </ul>
+            </div>
+            <div class="skill-category card">
+              <h3><i class="fa-solid fa-database"></i> Database</h3>
+              <ul>
+                <li><i class="fa-solid fa-angle-right"></i> SQL</li>
+                <li><i class="fa-solid fa-angle-right"></i> MySQL</li>
+              </ul>
+            </div>
+            <div class="skill-category card">
+              <h3><i class="fa-solid fa-network-wired"></i> Networking</h3>
+              <ul>
+                <li><i class="fa-solid fa-angles-right"></i> CCNA (Learning)</li>
+              </ul>
+            </div>
+            <div class="skill-category card">
+              <h3><i class="fa-solid fa-shield-halved"></i> Information Security Interests</h3>
+              <ul>
+                <li><i class="fa-solid fa-angle-right"></i> Cybersecurity fundamentals</li>
+                <li><i class="fa-solid fa-angle-right"></i> Cryptography basics</li>
+                <li><i class="fa-solid fa-angle-right"></i> Secure coding practices</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section" data-parallax-section>
+        <div class="container">
+          <div class="section-header gsap-section-header">
+            <h2>Projects</h2>
+            <p>Some of the projects that represent my learning and interests.</p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card card">
+              <div class="project-image-wrapper">
+                <!-- Replace with your actual project image -->
+               
+              </div>
+              <div class="project-content">
+                <h3>Simple Address Book (C Project)</h3>
+                <p>
+                  A simple address book built using C implementing concepts like file handling.
+                </p>
+                <div class="project-tags">
+                  <span>C</span>
+                  <span>FILE HANDLING</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card card">
+              <div class="project-image-wrapper">
+                <!-- Replace with your actual project image -->
+               
+              </div>
+              <div class="project-content">
+                <h3>Task Manager (C++ Project)</h3>
+                <p>
+                  A simple task manager built using C++ implementing concepts like file handling, inheritance, and
+                  multithreading.
+                </p>
+                <div class="project-tags">
+                  <span>C++</span>
+                  <span>OOP</span>
+                  <span>Multithreading</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card card">
+              <div class="project-image-wrapper">
+                <!-- Replace with your actual project image -->
+                
+              </div>
+              <div class="project-content">
+                <h3>Memory Box Website</h3>
+                <p>
+                  A creative website built with HTML and CSS that displays memories using interactive drawers and quotes.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>UI Design</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Placeholder for future projects -->
+            <article class="project-card card project-placeholder">
+              <div class="project-placeholder-inner">
+                <span class="badge">Coming Soon</span>
+                <h3>Your Next Project</h3>
+                <p>
+                  More projects in web development, information security, and networking will be added here as I continue
+                  learning.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section section-alt" data-parallax-section>
+        <div class="container">
+          <div class="section-header gsap-section-header">
+            <h2>Contact</h2>
+            <p>Feel free to reach out for opportunities, collaborations, or questions.</p>
+          </div>
+          <div class="contact-grid">
+            <div class="card contact-card">
+              <h3>Contact Information</h3>
+              <ul class="contact-list">
+                <li>
+                  <i class="fa-solid fa-user"></i>
+                  <span><strong>Name:</strong> Heer Patel</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-envelope"></i>
+                  <span><strong>Email:</strong> <a href="mailto:heerpatel7889@gmail.com">heerpatel7889@gmail.com</a></span>
+                </li>
+                <li>
+                  <i class="fa-brands fa-github"></i>
+                  <span>
+                    <strong>GitHub:</strong>
+                    <a href="https://github.com/heerpatel3737" target="_blank" rel="noreferrer">
+                      github.com/heerpatel3737
+                    </a>
+                  </span>
+                </li>
+                <li>
+                  <i class="fa-brands fa-linkedin"></i>
+                  <span>
+                    <strong>LinkedIn:</strong>
+                    <a href="https://www.linkedin.com/in/heer-patel-0063b7318" target="_blank" rel="noreferrer">
+                      linkedin.com/in/heer-patel-0063b7318
+                    </a>
+                  </span>
+                </li>
+              </ul>
+            </div>
+            <div class="card contact-card">
+              <h3>Let’s Connect</h3>
+              <p>
+                I'm always open to discussing new projects, learning opportunities, internships, and collaborations in web
+                development, information security, and networking.
+              </p>
+              <p>
+                You can reach me directly via email or connect with me on LinkedIn and GitHub. I look forward to connecting
+                with you!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer gsap-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Heer Patel. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="mailto:heerpatel7889@gmail.com" class="magnetic-el" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="https://github.com/heerpatel3737" target="_blank" rel="noreferrer" class="magnetic-el" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/heer-patel-0063b7318"
+            target="_blank"
+            rel="noreferrer"
+            class="magnetic-el"
+            aria-label="LinkedIn"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- GSAP + ScrollTrigger (smooth scroll is custom JS, no plugin needed) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+      document.documentElement.classList.remove("no-js");
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
